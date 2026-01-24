@@ -1,18 +1,15 @@
 package Models;
 
-public class User {
-    private String userType ;
+public class UserLogin {
+
     private String username;
     private String password;
+    private String tipoAcesso ;
 
-    public User(String userType, String username, String password) {
-        this.userType = userType;
+    public UserLogin(String username, String password, String tipoAcesso) {
         this.username = username;
         this.password = password;
-    }
-
-    public String getUserType() {
-        return userType;
+        this.tipoAcesso = tipoAcesso;
     }
 
     public String getUsername() {
@@ -23,4 +20,7 @@ public class User {
         return password;
     }
 
+    public String getTipoAcesso() {
+        return tipoAcesso;
+    }
 }
