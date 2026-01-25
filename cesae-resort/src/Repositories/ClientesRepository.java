@@ -11,10 +11,10 @@ public class ClientesRepository {
     private ArrayList<Cliente> clientesArrayList;
 
     public ClientesRepository() throws FileNotFoundException, FileNotFoundException {
-        this.clientesArrayList = FileReader.readSalesCsvFile("files/minimercado.csv");
+        this.clientesArrayList = FileReader.readClientesCsvFile("cesae-resort/src/Files/clientes.csv");
     }
 
     public ArrayList<Cliente> getSalesArrayList() {
-        return salesArrayList;
+        return clientesArrayList;
     }
 }

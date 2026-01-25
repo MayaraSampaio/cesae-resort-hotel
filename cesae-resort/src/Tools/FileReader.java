@@ -148,12 +148,12 @@ public class FileReader {
         return quartosArray;
     }
 
-    public static ArrayList<RatingExperiencia> readTestemunhosCsvFile(String filePath) throws FileNotFoundException {
+    public static ArrayList<RatingExperiencia> readRatingExperienciaCsvFile(String filePath) throws FileNotFoundException {
 
-        ArrayList<RatingExperiencia> testemunhosArray = new ArrayList<RatingExperiencia>();
+        ArrayList<RatingExperiencia> ratingExperienciaArray = new ArrayList<RatingExperiencia>();
 
-        File testemunhosFile = new File(filePath);
-        Scanner fileScanner = new Scanner(testemunhosFile);
+        File ratingExperienciaFile = new File(filePath);
+        Scanner fileScanner = new Scanner(ratingExperienciaFile);
 
 
         fileScanner.nextLine();
@@ -169,10 +169,10 @@ public class FileReader {
             int newRatingGuia = Integer.parseInt(separatedLine[3]);
 
             RatingExperiencia ratingExperiencia= new RatingExperiencia(newId, newIdExperiencia, newRatingExperiencia, newRatingGuia);
-            testemunhosArray.add(ratingExperiencia);
+            ratingExperienciaArray.add(ratingExperiencia);
         }
 
-        return testemunhosArray;
+        return ratingExperienciaArray;
     }
 
     public static ArrayList<Reserva> readReservasCsvFile(String filePath) throws FileNotFoundException {
