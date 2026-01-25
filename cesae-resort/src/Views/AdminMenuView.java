@@ -1,10 +1,17 @@
 package Views;
 
+import Controllers.AdminController;
+
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
 public class AdminMenuView {
+    private AdminController adminController;
 
+
+    public AdminMenuView() throws FileNotFoundException {
+        this.adminController = new AdminController();
+    }
 
     public void menu() throws FileNotFoundException {
         Scanner input = new Scanner(System.in);
@@ -41,7 +48,7 @@ public class AdminMenuView {
                     break;
 
                 case 4:
-                    //consultarTipologiaMaisReservada();
+                    consultarTipologiaMaisReservada();
                     break;
 
                 case 5:
@@ -78,5 +85,9 @@ public class AdminMenuView {
             }
 
         } while (opcao != 0);
+    }
+    private void consultarTipologiaMaisReservada() throws FileNotFoundException {
+        System.out.println("**** TIPOLOGIA DE QUARTO MAIS RESERVADA ****");
+        System.out.println(adminController.consultarTipologiaQuartoMaisReservada());
     }
 }

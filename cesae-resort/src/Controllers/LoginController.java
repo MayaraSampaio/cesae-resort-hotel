@@ -12,7 +12,15 @@ public class LoginController {
     public LoginController() throws FileNotFoundException {
         this.usersRepository = new UserLoginRepository();
     }
-
+    /**
+     * Valida credenciais de login comparando o username e password fornecidos
+     * com os utilizadores carregados do ficheiro CSV.
+     *
+     * @param usernameInput username introduzido pelo utilizador
+     * @param passwordInput password introduzida pelo utilizador
+     * @return tipo de acesso ("ADMIN", "GESTAO", "GUIA") se for válido,
+     *         ou "ERROR" se as credenciais forem inválidas
+     */
     public String validateLogin(String usernameInput, String passwordInput){
 
         for(UserLogin userAtual: this.usersRepository.getUsersArrayList()){

@@ -17,7 +17,13 @@ public class ClienteController {
         this.experienciasRepository = new ExperienciasRepository();
         this.vendasExperienciasRepository = new VendasExperienciasRepository();
     }
-
+    /**
+     * Consulta a experiência mais vendida (top-seller).
+     * O cálculo é feito contando quantas vendas existem para cada experiência.
+     *
+     * @return String com a informação da experiência mais vendida (nome e preços),
+     *         ou uma mensagem caso não seja encontrada
+     */
     public String consultaExperienciaMaisVendida() {
         String idAtualExperiencia ="";
         int maiorNumeroDeVendaAtual = 0;
@@ -41,7 +47,12 @@ public class ClienteController {
 
         return encontraExperienciaPorId(idAtualExperiencia);
     }
-
+    /**
+     * Procura uma experiência através do seu identificador.
+     *
+     * @param id identificador da experiência (ex: "E01", "E02", ...)
+     * @return String com o nome e preços da experiência, ou mensagem de erro caso não exista
+     */
     public String encontraExperienciaPorId(String id){
         for (Experiencia experiencia : experienciasRepository.getExperienciasArrayList() ){
             if (experiencia.getId().equals(id)){
@@ -49,7 +60,6 @@ public class ClienteController {
                 return mensagem;
             }
         }
-
         return "Essa experiência não foi encontrada";
     }
 }

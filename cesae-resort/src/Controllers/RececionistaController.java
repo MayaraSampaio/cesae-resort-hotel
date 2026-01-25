@@ -20,6 +20,14 @@ public class RececionistaController {
         this.quartosRepository = new QuartosRepository();
         this.reservaRepository = new ReservaRepository();
     }
+
+    /**
+     * Obtém a lista de quartos disponíveis para uma semana específica.
+     * Um quarto é considerado disponível se não existir nenhuma reserva para o mesmo
+     * número de quarto no ano, mês e semana definidos.
+     *
+     * @return ArrayList com os quartos disponíveis
+     */
     public ArrayList<Quarto> consultaQuartosDisponiveis(){
         ArrayList<Quarto> quartosDisponiveis = new ArrayList<Quarto>();
         int ano = 2025;

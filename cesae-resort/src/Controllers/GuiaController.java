@@ -17,7 +17,15 @@ public class GuiaController {
         this.experienciasRepository = new ExperienciasRepository();
         this.vendasExperienciasRepository = new VendasExperienciasRepository();
     }
-
+    /**
+     * Consulta o histórico de experiências de um guia específico.
+     * Para cada experiência da responsabilidade do guia (idGuiaExperiencia),
+     * calcula o total de bilhetes vendidos para adultos e crianças e o valor total arrecadado.
+     *
+     * @param idGuia identificador do guia (ex: "G01", "G02", ...)
+     * @return ArrayList de Strings com a informação de cada experiência do guia,
+     *         incluindo nome, total de adultos, total de crianças e valor total arrecadado
+     */
     public ArrayList<String> consultarHistoricoExperiencias(String idGuia){
         ArrayList<String> linhas = new ArrayList<String>();
         for(Experiencia experiencia : experienciasRepository.getExperienciasArrayList()) {
