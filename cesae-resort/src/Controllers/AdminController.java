@@ -58,4 +58,32 @@ public class AdminController {
         }
         return "Tipologia mais reservada: " + descricao + "| id =" + idTipologiaMaisReservadaAtual + " | Reservas: " + quantidadeReservasAtual;
     }
+
+    public int consultarTotalReservas() {
+        return 0;
+    }
+    public double consultarTotalReceitas() {
+        return 0;
+    }
+    public double consultarReceitasMensais() {
+        return 0;
+    }
+    public String consultarExperienciaMaisProcuradaAdultos() {
+        return "";
+    }
+    public String consultarExperienciaMaisProcuradaCriancas() {
+        return "";
+    }
+    public String consultarExperienciaMaisLucrativa() {
+        return "";
+    }
+    public String consultarExperienciaMenosLucrativa() {
+        return "";
+    }
+    public String consultarQuartoMelhorPrecoSemana() {
+        return "";
+    }
+    public boolean adicionarNovoLogin() {
+        return false;
+    }
 }

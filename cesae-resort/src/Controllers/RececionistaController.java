@@ -51,4 +51,18 @@ public class RececionistaController {
         }
         return quartosDisponiveis;
     }
+
+
+    public ArrayList<String> consultarQuartosReservados() {
+        return null;
+    }
+    public ArrayList<String> consultarReservasAtuais() {
+        return null;
+    }
+    public boolean efetuarReserva() {
+        return false;
+    }
+    public boolean reservarExperiencia() {
+        return false;
+    }
 }

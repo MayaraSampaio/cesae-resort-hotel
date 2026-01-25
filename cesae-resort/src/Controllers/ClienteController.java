@@ -62,4 +62,12 @@ public class ClienteController {
         }
         return "Essa experiência não foi encontrada";
     }
+
+    private void consultarQuartosDisponiveis() {}
+
+    private void consultarExperienciasDisponiveis() {}
+
+    private void consultarExperienciaFavorita() {}
+
+    private void avaliarExperiencia() {}
 }
