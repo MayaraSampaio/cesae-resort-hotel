@@ -1,10 +1,22 @@
 package Views;
 
+import Controllers.GuiaController;
+
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
 public class GuiaMenuView {
+    private GuiaController guiaController;
+    private String idGuia;
+
+    public GuiaMenuView(String idGuia) throws FileNotFoundException {
+        this.guiaController= new GuiaController();
+        this.idGuia = idGuia;
+    }
+
+
     public void menu() throws FileNotFoundException {
+
         Scanner input = new Scanner(System.in);
         int opcao;
 
@@ -18,7 +30,7 @@ public class GuiaMenuView {
 
             switch (opcao) {
                 case 1:
-                    //consultarHistoricoExperiencias();
+                    consultarHistoricoExperiencias(idGuia);
                     break;
 
                 case 0:
@@ -31,6 +43,14 @@ public class GuiaMenuView {
             }
 
         } while (opcao != 0);
+    }
+
+    private void consultarHistoricoExperiencias(String idGuia) {
+        System.out.println("**** Consulta histórico de experiencias: ****");
+
+        for (String linha : guiaController.consultarHistoricoExperiencias(idGuia)) {
+            System.out.println(linha);
+        }
     }
 
 }

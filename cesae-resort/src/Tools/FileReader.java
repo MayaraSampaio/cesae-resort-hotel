@@ -30,7 +30,7 @@ public class FileReader {
             String newUserPassword = separatedLine[1];
             String newUserType = separatedLine[2];
 
-            UserLogin newUser = new UserLogin(newUserType, newUsername, newUserPassword);
+            UserLogin newUser = new UserLogin(newUsername, newUserPassword, newUserType);
             usersArray.add(newUser);
         }
 
